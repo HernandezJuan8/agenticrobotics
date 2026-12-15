@@ -1,9 +1,3 @@
-#!/bin/bash
-# AI-use note: this file was written with the help of an AI coding assistant
-# (Claude by Anthropic, used through Claude Code) under the direction of
-# Juan Hernandez, who designed the system, tested this code on the robot and
-# reviewed the changes. CS 678 final project, Fall 2026.
-# Quiet speaker test that logs power state to disk (synced) so we can see what happened if the Pi resets.
 LOG=/home/uriel/uriel/speaker_test_power.log
 pkill -f robot.py && sleep 1
 python3 - <<'PY'
