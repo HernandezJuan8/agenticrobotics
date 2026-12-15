@@ -1,0 +1,16 @@
+# Python packages for the Pi (install into a venv created with --system-site-packages,
+# so it can also import picamera2 and hailo_platform from apt: sudo apt install hailo-all python3-picamera2).
+# openwakeword is installed separately with: pip install --no-deps openwakeword
+numpy
+scipy
+pillow
+httpx
+ollama
+piper-tts
+faster-whisper
+onnxruntime
+webrtcvad
+sounddevice
+st7789
+gpiod
+opencv-python-headless   # only for the optional live view (preview.py)
