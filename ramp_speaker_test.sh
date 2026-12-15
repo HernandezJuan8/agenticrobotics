@@ -1,8 +1,3 @@
-#!/bin/bash
-# AI-use note: this file was written with the help of an AI coding assistant
-# (Claude by Anthropic, used through Claude Code) under the direction of
-# Juan Hernandez, who designed the system, tested this code on the robot and
-# reviewed the changes. CS 678 final project, Fall 2026.
 # Plays a 1.5 s tone at rising volumes, logging power to disk (synced) between and during each step.
 LOG=/home/uriel/uriel/speaker_ramp.log; : > "$LOG"
 pkill -f robot.py && sleep 1
