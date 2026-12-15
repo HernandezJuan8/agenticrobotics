@@ -1,8 +1,3 @@
-#!/usr/bin/env python3
-# AI-use note: this file was written with the help of an AI coding assistant
-# (Claude by Anthropic, used through Claude Code) under the direction of
-# Juan Hernandez, who designed the system, tested this code on the robot and
-# reviewed the changes. CS 678 final project, Fall 2026.
 """
 robot.py - main program: wake word + Whisper + camera/AI HAT + Gemma 4 + speech,
 plus reactions to what the camera sees.
